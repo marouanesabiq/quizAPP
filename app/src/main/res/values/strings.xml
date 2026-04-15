@@ -1,0 +1,54 @@
+<resources>
+    <string name="app_name">Quiz App</string>
+
+    <!-- General -->
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="sign_in">Sign in</string>
+    <string name="register_link">to register click here</string>
+    <string name="register">Register</string>
+    <string name="name">Name</string>
+    <string name="email_required">Email *</string>
+    <string name="password_required">Password *</string>
+    <string name="confirm_password">Confirm password</string>
+    <string name="next">Next</string>
+    <string name="logout">Logout</string>
+    <string name="try_again">Try again</string>
+    <string name="your_score">Votre score est :</string>
+
+    <!-- Activity Titles -->
+    <string name="title_activity_quiz1">Quiz 1</string>
+    <string name="title_activity_main">Main</string>
+
+    <!-- Quiz questions -->
+    <string name="quiz_1">Quiz 1</string>
+    <string name="quiz_2">Quiz 2</string>
+    <string name="quiz_3">Quiz 3</string>
+    <string name="quiz_4">Quiz 4</string>
+    <string name="quiz_5">Quiz 5</string>
+
+    <string name="q1_text">A cette intersection, je laisse la priorité à droite :</string>
+    <string name="q2_text">Le panneau de danger indique une succession de virages dont le 1er est :</string>
+    <string name="q3_text">Avant de partir, je laisse tourner mon moteur pour qu\'il monte en température :</string>
+    <string name="q4_text">En tant qu\'automobiliste, vous devez être plus vigilant lorsque :</string>
+    <string name="q5_text">En conduisant, je peux utiliser mon portable pour écrire un texto ou composer un numéro :</string>
+
+    <!-- Answers -->
+    <string name="yes">Oui</string>
+    <string name="no">Non</string>
+    <string name="right">À droite</string>
+    <string name="left">À gauche</string>
+    <string name="tram_stopped">Le tramway est arrêté</string>
+    <string name="tram_moving">Le tramway circule</string>
+
+    <!-- Messages -->
+    <string name="choose_answer">Merci de choisir une réponse S.V.P !</string>
+    <string name="login_error">Login or password incorrect !</string>
+    <string name="login_success">Login successful!</string>
+    <string name="required_fields">Please fill in the required fields</string>
+    <string name="confirm_password_required">Please confirm your password</string>
+    <string name="password_length">Password must be at least 6 characters</string>
+    <string name="password_mismatch">Passwords do not match</string>
+    <string name="registration_success">Registration Successful!</string>
+    <string name="thank_you">Merci de votre Participation !</string>
+</resources>
